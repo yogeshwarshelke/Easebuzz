@@ -1,0 +1,19 @@
+1. You are leading a team of 4 QA engineers. The sprint velocity is dropping due to flaky automation tests. How will you handle this situation?
+-->
+I would first identify and categorize flaky tests (timing issues, environment instability, bad locators).
+Quarantine flaky tests so they don’t block CI/CD pipelines
+Stabilize tests by adding explicit waits, retries, and better selectors
+Work with DevOps to fix environment/data inconsistencies
+Introduce test reliability metrics - pass rate, flakiness %
+Ensure team follows code review standards for automation
+
+2. During production release, you find 2 critical bugs reported by the client that were missed in QA. What’s your approach to fix gaps in process and testing?
+-->
+First, I would prioritize immediate fixes with dev team and ensure a hotfix release.
+Then focus on process improvement:
+Perform Root Cause Analysis for each missed bug
+Identify gaps (test coverage, missed scenarios, data issues)
+Strengthen test cases + add regression coverage
+Introduce pre-release sanity + exploratory testing
+Improve requirement understanding & QA involvement early
+Add production-like test environments
